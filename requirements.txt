@@ -1,0 +1,4 @@
+bcrypt==5.1.0
+psycopg==3.3.10
+psycopg-binary==3.3.10
+streamlit==1.68.0
